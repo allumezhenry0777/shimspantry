@@ -1,0 +1,12 @@
+const toggle=document.querySelector('.menu-toggle');
+const nav=document.querySelector('#site-nav');
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');
+toggle.setAttribute('aria-expanded',String(open))});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');
+toggle.setAttribute('aria-expanded','false')}));
+const observed=document.querySelectorAll('.manifesto-grid,.section-head,.service-list,.process-content,.category,.principle-grid article,.global>*,.contact h2');
+observed.forEach(el=>el.classList.add('reveal'));
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');
+io.unobserve(e.target)}}),{threshold:.12});
+observed.forEach(el=>io.observe(el));
+document.querySelector('.project-form').addEventListener('submit',event=>{event.preventDefault();document.querySelector('.form-note').textContent='문의 기능 연결 전 미리보기입니다. 운영 채널 확정 후 바로 제출할 수 있도록 연결됩니다.'});
