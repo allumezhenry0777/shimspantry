@@ -97,8 +97,25 @@
 
     <section class="contact" id="contact">
       <p class="section-label light">START A PROJECT</p><h2>브랜드의 다음 단계,<br><em>함께 시작해볼까요?</em></h2><p>새 브랜드 런칭부터 기존 브랜드의 유통·마케팅·제조까지, 지금 필요한 일을 알려주세요.</p>
+      <p>이메일 문의: <a href="mailto:kate@shimspantry.com">kate@shimspantry.com</a></p>
       <div class="contact-actions"><a class="btn ivory" href="#project-form">프로젝트 문의 남기기</a><a class="btn outline" href="#services">서비스 다시 살펴보기</a></div>
-      <form class="project-form" id="project-form"><label><span>브랜드 / 회사명</span><input name="company" autocomplete="organization" placeholder="브랜드 또는 회사명을 입력해주세요"></label><label><span>담당자명</span><input name="name" autocomplete="name" placeholder="성함을 입력해주세요"></label><label><span>연락받을 이메일</span><input type="email" name="email" autocomplete="email" placeholder="이메일을 입력해주세요"></label><fieldset class="service-options"><legend>필요한 서비스 <span>(복수 선택)</span></legend><label><input type="checkbox" name="services" value="launch"><span>브랜드 런칭</span></label><label><input type="checkbox" name="services" value="vendor"><span>벤더·유통</span></label><label><input type="checkbox" name="services" value="influencer"><span>인플루언서 마케팅</span></label><label><input type="checkbox" name="services" value="manufacturing"><span>제품 기획·제조</span></label><label><input type="checkbox" name="services" value="consultation"><span>상담 후 결정</span></label></fieldset><label class="full"><span>프로젝트 소개</span><textarea name="message" rows="4" placeholder="브랜드의 현재 단계, 필요한 서비스, 제품 카테고리와 목표 일정 등을 자유롭게 적어주세요"></textarea></label><button type="submit" class="btn ivory">상담 요청 준비하기</button><p class="form-note" role="status">현재 문의 폼은 오픈 준비 중입니다. 제출 기능은 운영 채널 확정 후 연결됩니다.</p></form>
+      <form class="project-form" id="project-form" action="https://formsubmit.co/kate@shimspantry.com" method="POST" accept-charset="UTF-8">
+        <input type="hidden" name="_subject" value="[SHIMSPANTRY] 새 프로젝트 문의">
+        <input type="hidden" name="_template" value="table">
+        <label><span>브랜드 / 회사명</span><input name="company" maxlength="150" autocomplete="organization" placeholder="브랜드 또는 회사명을 입력해주세요"></label>
+        <label><span>담당자명 (필수)</span><input name="name" required maxlength="100" autocomplete="name" placeholder="성함을 입력해주세요"></label>
+        <label><span>연락받을 이메일 (필수)</span><input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="이메일을 입력해주세요"></label>
+        <fieldset class="service-options"><legend>필요한 서비스 <span>(복수 선택)</span></legend>
+          <label><input type="checkbox" name="services" value="브랜드 런칭"><span>브랜드 런칭</span></label>
+          <label><input type="checkbox" name="services" value="벤더·유통"><span>벤더·유통</span></label>
+          <label><input type="checkbox" name="services" value="인플루언서 마케팅"><span>인플루언서 마케팅</span></label>
+          <label><input type="checkbox" name="services" value="제품 기획·제조"><span>제품 기획·제조</span></label>
+          <label><input type="checkbox" name="services" value="상담 후 결정"><span>상담 후 결정</span></label>
+        </fieldset>
+        <label class="full"><span>프로젝트 소개 (필수)</span><textarea name="message" required maxlength="5000" rows="4" placeholder="브랜드의 현재 단계, 필요한 서비스, 제품 카테고리와 목표 일정 등을 자유롭게 적어주세요"></textarea></label>
+        <button type="submit" class="btn ivory">프로젝트 문의 보내기</button>
+        <p class="form-note">입력한 내용은 FormSubmit을 통해 kate@shimspantry.com으로 전달됩니다. 전송 후 보안 확인 및 완료 화면으로 이동합니다.</p>
+      </form>
     </section>
   </main>
   <footer><img src="assets/logo.png" alt="SHIMSPANTRY"><p>BRAND LAUNCH · VENDOR · MARKETING · MANUFACTURING</p><p>© 2026 SHIMSPANTRY. All rights reserved.</p></footer>
