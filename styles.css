@@ -144,3 +144,17 @@ footer p:last-child{margin-left:0;width:100%}
 .project-form button{border:0;cursor:pointer}
 .form-note{grid-column:2/-1;margin:0!important;align-self:center;font-size:11px!important;text-align:left;color:#94b4b1!important}
 @media(max-width:900px){.project-form{grid-template-columns:1fr}.project-form label.full,.form-note{grid-column:auto}}
+
+/* Brand launch positioning and service selection */
+.hero h1{font-size:clamp(42px,4.1vw,64px);line-height:1.28;overflow-wrap:anywhere}
+.hero h1 em{font-style:normal}
+.process-note{font-size:13px;line-height:1.8;color:#c1d2d0;margin:28px 0 0}
+.service-options{grid-column:1/-1;border:0;padding:0;margin:8px 0 4px;display:flex;flex-wrap:wrap;gap:12px 24px}
+.service-options legend{font-size:11px;color:#b8cfcc;margin-bottom:14px}
+.service-options legend span{color:#94b4b1}
+.service-options label{flex-direction:row;align-items:center;cursor:pointer;gap:8px}
+.service-options input{width:16px;height:16px;margin:0;accent-color:#d6bd8b}
+.service-options label>span{font-size:13px;color:#fff}
+section[id],form[id]{scroll-margin-top:100px}
+@media(max-width:900px){.hero h1{font-size:clamp(32px,6vw,48px)}.service-options{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none;transform:none}.btn,.category-photo img{transition:none}}
